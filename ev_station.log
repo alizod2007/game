@@ -1,0 +1,16 @@
+2026-04-19 17:04:12 - INFO - EVStation - [ACTION] User: Alizod (ID: 1) - Вход в систему - Started
+2026-04-19 17:04:12 - INFO - EVStation - [ACTION] User: Alizod (ID: 1) - Вход в систему - Completed successfully
+2026-04-19 17:04:12 - INFO - EVStation - [INFO] User: Alizod (ID: 1) - Пользователь вошел в систему: Alizod200752@gmail.com (Роль: user)
+2026-04-19 17:04:24 - INFO - EVStation - [INFO] User: Alizod (ID: 1) - Пользователь вышел из системы
+2026-04-19 17:53:47,778 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - START
+2026-04-19 17:53:47,779 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - SUCCESS
+2026-04-19 17:53:48,803 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - START
+2026-04-19 17:53:48,804 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - SUCCESS
+2026-04-19 17:53:52,564 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - START
+2026-04-19 17:53:52,565 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - SUCCESS
+2026-04-19 18:13:40,680 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Register - START
+2026-04-19 18:13:40,680 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Register - SUCCESS
+2026-04-19 18:13:42,772 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Register - START
+2026-04-19 18:13:42,773 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Register - SUCCESS
+2026-04-19 18:13:47,872 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - START
+2026-04-19 18:13:47,872 - INFO - EVStation - [ACTION] User: Anonymous (Role: None) - Login - SUCCESS
